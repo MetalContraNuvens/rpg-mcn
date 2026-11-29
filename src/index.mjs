@@ -1,0 +1,6 @@
+// API pública do núcleo rpg-mcn.
+export { Constantes } from "./core/Constantes.mjs";
+export { congelarProfundo } from "./core/ObjetoUtils.mjs";
+export { grauDeSucesso, paraIndice } from "./core/Indices.mjs";
+export { Utils } from "./core/Utils.mjs";
+export { DanoMatriz } from "./core/DanoMatriz.mjs";
