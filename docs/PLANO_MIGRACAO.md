@@ -30,7 +30,7 @@
   - Criar `src/core/DanoMatriz.mjs` (consumindo `Utils.mjs` e `Constantes.mjs`) e `tests/dano_matriz.test.mjs`.
   - Reexportar `DanoMatriz` em `src/index.mjs` e validar com `node --test`.
 
-- [ ] **Etapa 3 — Parser de Macros (`MacroParser.mjs`):**
+- [x] **Etapa 3 — Parser de Macros (`MacroParser.mjs`):**
   - Ler `GoTMCN/Ficha/Sistema/MacroParser.lua` e `GoTMCN/.tests/test_macro_parser.lua`.
   - Criar `src/core/MacroParser.mjs` (atenção estrita a RegExp JS e índices 0-based) e `tests/macro_parser.test.mjs`.
   - Reexportar `MacroParser` em `src/index.mjs` e validar com `node --test`.
