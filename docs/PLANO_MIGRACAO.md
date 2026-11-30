@@ -40,7 +40,7 @@
   - Criar `src/core/CondicoesSaude.mjs` e `tests/condicoes_saude.test.mjs`.
   - Reexportar `CondicoesSaude` em `src/index.mjs` e validar com `node --test`.
 
-- [ ] **Etapa 5 — Armas e Formatador de Combate (`RegrasArmas.mjs` + `FormatadorCombate.mjs`):**
+- [x] **Etapa 5 — Armas e Formatador de Combate (`RegrasArmas.mjs` + `FormatadorCombate.mjs`):**
   - Ler `GoTMCN/Ficha/Abas/Combate/RegrasArmas.lua`, `FormatadorCombate.lua` e `GoTMCN/.tests/test_regras_armas.lua`.
   - Criar `src/core/RegrasArmas.mjs`, `src/core/FormatadorCombate.mjs` e `tests/regras_armas.test.mjs`.
   - Reexportar ambos em `src/index.mjs` e validar com `node --test`.
