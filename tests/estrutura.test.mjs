@@ -37,6 +37,10 @@ test("src/index.mjs reexporta os símbolos públicos", () => {
   assert.equal(typeof api.InfluenciaMatriz.obterLinhasNEI, "function");
   assert.equal(typeof api.EfeitosIniciativaIntriga, "object");
   assert.equal(typeof api.EfeitosIniciativaIntriga.obterLinhas, "function");
+  assert.equal(typeof api.RegrasIntriga, "object");
+  assert.equal(typeof api.RegrasIntriga.calcularDI, "function");
+  assert.equal(typeof api.FormatadorIntriga, "object");
+  assert.equal(typeof api.FormatadorIntriga.formatarCabecalho, "function");
   assert.equal(api.Constantes.Rolagem.CODIGO_PASSIVOS, "1d20+9");
   assert.ok(Object.isFrozen(api.Constantes));
 });

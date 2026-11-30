@@ -11,3 +11,5 @@ export { FormatadorCombate } from "./core/FormatadorCombate.mjs";
 export { RegrasCorpoArmadura } from "./core/RegrasCorpoArmadura.mjs";
 export { InfluenciaMatriz } from "./core/InfluenciaMatriz.mjs";
 export { EfeitosIniciativaIntriga } from "./core/EfeitosIniciativaIntriga.mjs";
+export { RegrasIntriga } from "./core/RegrasIntriga.mjs";
+export { FormatadorIntriga } from "./core/FormatadorIntriga.mjs";

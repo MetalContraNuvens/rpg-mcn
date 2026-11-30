@@ -55,7 +55,7 @@
   - Criar `src/core/InfluenciaMatriz.mjs`, `src/core/EfeitosIniciativaIntriga.mjs` e `tests/intriga_efeitos.test.mjs`.
   - Reexportar ambos em `src/index.mjs` e validar com `node --test`.
 
-- [ ] **Etapa 8 — Regras e Formatador de Intriga (`RegrasIntriga.mjs` + `FormatadorIntriga.mjs`):**
+- [x] **Etapa 8 — Regras e Formatador de Intriga (`RegrasIntriga.mjs` + `FormatadorIntriga.mjs`):**
   - Ler `GoTMCN/Ficha/Abas/Intriga/RegrasIntriga.lua`, `FormatadorIntriga.lua` e a parte restante de `GoTMCN/.tests/test_intriga.lua`.
   - Criar `src/core/RegrasIntriga.mjs`, `src/core/FormatadorIntriga.mjs` e `tests/intriga_regras.test.mjs`.
   - Reexportar ambos em `src/index.mjs` e validar com `node --test`.
