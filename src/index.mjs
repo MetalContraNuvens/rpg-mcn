@@ -5,3 +5,4 @@ export { grauDeSucesso, paraIndice } from "./core/Indices.mjs";
 export { Utils } from "./core/Utils.mjs";
 export { DanoMatriz } from "./core/DanoMatriz.mjs";
 export { MacroParser } from "./core/MacroParser.mjs";
+export { CondicoesSaude } from "./core/CondicoesSaude.mjs";

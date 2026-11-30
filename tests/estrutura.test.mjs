@@ -25,6 +25,8 @@ test("src/index.mjs reexporta os símbolos públicos", () => {
   assert.equal(typeof api.DanoMatriz.calcular, "function");
   assert.equal(typeof api.MacroParser, "object");
   assert.equal(typeof api.MacroParser.getArgsRolagem, "function");
+  assert.equal(typeof api.CondicoesSaude, "object");
+  assert.equal(typeof api.CondicoesSaude.isDebilitado, "function");
   assert.equal(api.Constantes.Rolagem.CODIGO_PASSIVOS, "1d20+9");
   assert.ok(Object.isFrozen(api.Constantes));
 });

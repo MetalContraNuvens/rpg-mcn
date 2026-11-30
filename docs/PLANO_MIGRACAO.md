@@ -35,7 +35,7 @@
   - Criar `src/core/MacroParser.mjs` (atenção estrita a RegExp JS e índices 0-based) e `tests/macro_parser.test.mjs`.
   - Reexportar `MacroParser` em `src/index.mjs` e validar com `node --test`.
 
-- [ ] **Etapa 4 — Condições de Saúde (`CondicoesSaude.mjs`):**
+- [x] **Etapa 4 — Condições de Saúde (`CondicoesSaude.mjs`):**
   - Ler `GoTMCN/Ficha/Sistema/CondicoesSaude.lua` e `GoTMCN/.tests/test_condicoes_saude.lua`.
   - Criar `src/core/CondicoesSaude.mjs` e `tests/condicoes_saude.test.mjs`.
   - Reexportar `CondicoesSaude` em `src/index.mjs` e validar com `node --test`.

@@ -313,6 +313,7 @@ export const Constantes = congelarProfundo({
     ROTULO_SEM_ATRIBUTO: "(atributo mod. de dano do item não selecionado)",
     ROTULO_SEM_ESPECIALIDADE: "(especialidade do item não selecionada)",
     ROTULO_CATEGORIA_COMUM: "Comum",
+    ROTULO_LINK_FERIMENTO: "ferimento",
     ROTULO_LINK_LESAO: "lesao",
     ROTULO_LINK_QUEBRAR_OBJETO: "quebrar-objeto",
     ROTULO_CONDICAO: " está muito debilitado!",
