@@ -45,7 +45,7 @@
   - Criar `src/core/RegrasArmas.mjs`, `src/core/FormatadorCombate.mjs` e `tests/regras_armas.test.mjs`.
   - Reexportar ambos em `src/index.mjs` e validar com `node --test`.
 
-- [ ] **Etapa 6 — Corpo e Armadura (`RegrasCorpoArmadura.mjs`):**
+- [x] **Etapa 6 — Corpo e Armadura (`RegrasCorpoArmadura.mjs`):**
   - Ler `GoTMCN/Ficha/Abas/Combate/RegrasCorpoArmadura.lua` e `GoTMCN/.tests/test_regras_corpo_armadura.lua`.
   - Criar `src/core/RegrasCorpoArmadura.mjs` e `tests/regras_corpo_armadura.test.mjs`.
   - Reexportar `RegrasCorpoArmadura` em `src/index.mjs` e validar com `node --test`.

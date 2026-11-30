@@ -31,6 +31,8 @@ test("src/index.mjs reexporta os símbolos públicos", () => {
   assert.equal(typeof api.RegrasArmas.getDanoArma, "function");
   assert.equal(typeof api.FormatadorCombate, "object");
   assert.equal(typeof api.FormatadorCombate.formatarCabecalho, "function");
+  assert.equal(typeof api.RegrasCorpoArmadura, "object");
+  assert.equal(typeof api.RegrasCorpoArmadura.calcularDeslocamentos, "function");
   assert.equal(api.Constantes.Rolagem.CODIGO_PASSIVOS, "1d20+9");
   assert.ok(Object.isFrozen(api.Constantes));
 });

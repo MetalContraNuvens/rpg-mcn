@@ -8,3 +8,4 @@ export { MacroParser } from "./core/MacroParser.mjs";
 export { CondicoesSaude } from "./core/CondicoesSaude.mjs";
 export { RegrasArmas } from "./core/RegrasArmas.mjs";
 export { FormatadorCombate } from "./core/FormatadorCombate.mjs";
+export { RegrasCorpoArmadura } from "./core/RegrasCorpoArmadura.mjs";
