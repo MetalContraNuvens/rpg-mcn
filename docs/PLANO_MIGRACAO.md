@@ -50,7 +50,7 @@
   - Criar `src/core/RegrasCorpoArmadura.mjs` e `tests/regras_corpo_armadura.test.mjs`.
   - Reexportar `RegrasCorpoArmadura` em `src/index.mjs` e validar com `node --test`.
 
-- [ ] **Etapa 7 — Influência e Iniciativas de Intriga (`InfluenciaMatriz.mjs` + `EfeitosIniciativaIntriga.mjs`):**
+- [x] **Etapa 7 — Influência e Iniciativas de Intriga (`InfluenciaMatriz.mjs` + `EfeitosIniciativaIntriga.mjs`):**
   - Ler `GoTMCN/Ficha/Abas/Intriga/InfluenciaMatriz.lua`, `EfeitosIniciativaIntriga.lua` e a parte correspondente de `GoTMCN/.tests/test_intriga.lua`.
   - Criar `src/core/InfluenciaMatriz.mjs`, `src/core/EfeitosIniciativaIntriga.mjs` e `tests/intriga_efeitos.test.mjs`.
   - Reexportar ambos em `src/index.mjs` e validar com `node --test`.
